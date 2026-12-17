@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Éclat — Pizzas, tacos, paninis et sandwichs</title>
+  <meta name="description" content="Éclat : pizzas, tacos, paninis et sandwichs. Le goût d’exception, l’art de recevoir.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== EN-TÊTE ==================== -->
+  <header class="entete">
+    <a href="#accueil" class="logo">ÉCLAT</a>
+    <nav class="navigation" id="navigation">
+      <a href="#accueil">Accueil</a>
+      <a href="#menu">La carte</a>
+      <a href="#maison">La maison</a>
+      <a href="#reservation">Réservation</a>
+    </nav>
+    <div class="actions">
+      <button type="button" class="bouton-panier" id="ouvrir-panier">
+        Panier <span class="compteur" id="compteur">0</span>
+      </button>
+      <button type="button" class="bouton-menu" id="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== ACCUEIL ==================== -->
+    <section class="accueil" id="accueil">
+      <div class="accueil-texte">
+        <p class="surtitre">Restaurant · Pizzas · Tacos · Paninis</p>
+        <h1>Éclat</h1>
+        <p class="slogan">Le goût d’exception, l’art de recevoir</p>
+        <div class="boutons">
+          <a href="#menu" class="bouton">Découvrir la carte</a>
+          <a href="#reservation" class="bouton bouton-contour">Réserver une table</a>
+        </div>
+      </div>
+      <div class="accueil-photo">
+        <img src="images/restaurant.jpg" alt="La salle du restaurant Éclat : bar, tables en bois et lumières chaleureuses">
+      </div>
+    </section>
+
+    <!-- ==================== LA CARTE ==================== -->
+    <section class="section menu" id="menu">
+      <p class="surtitre">Préparé à la commande</p>
+      <h2>Notre carte</h2>
+
+      <div class="filtres">
+        <button type="button" class="filtre actif" data-filtre="tout">Tout</button>
+        <button type="button" class="filtre" data-filtre="pizzas">Pizzas</button>
+        <button type="button" class="filtre" data-filtre="tacos">Tacos</button>
+        <button type="button" class="filtre" data-filtre="paninis">Paninis</button>
+        <button type="button" class="filtre" data-filtre="sandwichs">Sandwichs</button>
+      </div>
+
+      <!-- Pour changer un prix : modifiez data-prix. Chaque data-id doit rester unique. -->
+
+      <!-- ========== PIZZAS ========== -->
+      <article class="categorie" data-categorie="pizzas">
+        <figure class="categorie-photo">
+          <img src="images/pizza.jpg" alt="Pizza à la tomate, mozzarella, charcuterie, tomates cerises et basilic" loading="lazy">
+        </figure>
+        <div class="categorie-contenu">
+          <h3>Pizzas</h3>
+          <p class="categorie-intro">Pâte longuement fermentée, cuite à haute température.</p>
+          <ul class="plats">
+          <li class="plat" data-id="pizza-eclat" data-prix="26">
+            <div class="plat-texte">
+              <h4>Pizza Éclat</h4>
+              <p>Tomate, mozzarella, bresaola, tomates cerises, copeaux de parmesan, basilic</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          <li class="plat" data-id="pizza-margherita" data-prix="18">
+            <div class="plat-texte">
+              <h4>Margherita</h4>
+              <p>Sauce tomate, mozzarella fraîche, basilic, huile d’olive</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          <li class="plat" data-id="pizza-fromages" data-prix="25">
+            <div class="plat-texte">
+              <h4>Quatre Fromages</h4>
+              <p>Mozzarella, gorgonzola, parmesan, chèvre</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          <li class="plat" data-id="pizza-vegetarienne" data-prix="21">
+            <div class="plat-texte">
+              <h4>Végétarienne</h4>
+              <p>Tomate, mozzarella, poivrons, champignons, olives, oignons</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ========== TACOS ========== -->
+      <article class="categorie" data-categorie="tacos">
+        <figure class="categorie-photo">
+          <img src="images/tacos.jpg" alt="Trois tacos au bœuf avec coriandre, oignon rouge, radis et citron vert" loading="lazy">
+        </figure>
+        <div class="categorie-contenu">
+          <h3>Tacos</h3>
+          <p class="categorie-intro">Tortillas de maïs, garnitures fraîches et sauces maison. Servis par trois.</p>
+          <ul class="plats">
+          <li class="plat" data-id="tacos-boeuf" data-prix="22">
+            <div class="plat-texte">
+              <h4>Tacos au Bœuf</h4>
+              <p>Bœuf effiloché, oignon rouge, coriandre, fromage frais, crème d’avocat</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          <li class="plat" data-id="tacos-poulet" data-prix="19">
+            <div class="plat-texte">
+              <h4>Tacos au Poulet</h4>
+              <p>Poulet mariné, salsa fraîche, salade, sauce yaourt</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          <li class="plat" data-id="tacos-vege" data-prix="17">
+            <div class="plat-texte">
+              <h4>Tacos Végétariens</h4>
+              <p>Haricots noirs, maïs, avocat, pico de gallo</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ========== PANINIS ========== -->
+      <article class="categorie" data-categorie="paninis">
+        <figure class="categorie-photo">
+          <img src="images/panini.jpg" alt="Panini grillé au poulet, pesto, tomates séchées et fromage fondu, avec des potatoes" loading="lazy">
+        </figure>
+        <div class="categorie-contenu">
+          <h3>Paninis</h3>
+          <p class="categorie-intro">Ciabatta grillée, fromage fondant, servie avec des potatoes.</p>
+          <ul class="plats">
+          <li class="plat" data-id="panini-poulet" data-prix="17">
+            <div class="plat-texte">
+              <h4>Panini Poulet Pesto</h4>
+              <p>Poulet grillé, pesto, tomates séchées, fromage fondu, roquette</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          <li class="plat" data-id="panini-caprese" data-prix="14">
+            <div class="plat-texte">
+              <h4>Panini Caprese</h4>
+              <p>Mozzarella, tomate, pesto de basilic</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          <li class="plat" data-id="panini-thon" data-prix="15">
+            <div class="plat-texte">
+              <h4>Panini Thon</h4>
+              <p>Thon, fromage fondu, olives, poivrons grillés</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ========== SANDWICHS ========== -->
+      <article class="categorie sans-photo" data-categorie="sandwichs">
+        <div class="categorie-contenu">
+          <h3>Sandwichs</h3>
+          <p class="categorie-intro">Pain frais du jour, préparés à la commande.</p>
+          <ul class="plats">
+          <li class="plat" data-id="sandwich-club" data-prix="16">
+            <div class="plat-texte">
+              <h4>Club Éclat</h4>
+              <p>Poulet, œuf, tomate, salade, mayonnaise maison</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          <li class="plat" data-id="sandwich-escalope" data-prix="15">
+            <div class="plat-texte">
+              <h4>Escalope Croustillante</h4>
+              <p>Escalope panée, fromage, crudités, sauce blanche</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          <li class="plat" data-id="sandwich-kefta" data-prix="16">
+            <div class="plat-texte">
+              <h4>Sandwich Kefta</h4>
+              <p>Kefta grillée, oignons confits, harissa douce</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          <li class="plat" data-id="sandwich-thon" data-prix="12">
+            <div class="plat-texte">
+              <h4>Sandwich Tunisien</h4>
+              <p>Thon, œuf, olives, salade méchouia, harissa</p>
+            </div>
+            <span class="prix"></span>
+            <button class="ajouter" type="button" aria-label="Ajouter au panier">+</button>
+          </li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== LA MAISON ==================== -->
+    <section class="section maison" id="maison">
+      <p class="surtitre">La maison</p>
+      <h2>L’art de recevoir</h2>
+      <p>Une salle chaleureuse de bois, de brique et de lumière douce, où l’on prend le temps de bien manger. Chez Éclat, chaque plat est préparé avec des produits choisis et servi avec le sourire.</p>
+      <div class="atouts">
+        <div><h3>Fait maison</h3><p>Nos sauces et nos pâtes sont préparées sur place.</p></div>
+        <div><h3>Produits frais</h3><p>Des ingrédients sélectionnés chaque jour.</p></div>
+        <div><h3>Sur place ou à emporter</h3><p>Profitez de la salle ou emportez votre commande.</p></div>
+      </div>
+    </section>
+
+    <!-- ==================== RÉSERVATION ==================== -->
+    <section class="section reservation" id="reservation">
+      <p class="surtitre">Votre table vous attend</p>
+      <h2>Réservation</h2>
+      <form id="formulaire-reservation" class="formulaire">
+        <label>Nom complet
+          <input type="text" name="nom" required autocomplete="name">
+        </label>
+        <label>Téléphone
+          <input type="tel" name="telephone" required autocomplete="tel" pattern="[0-9 +]{8,}" title="Au moins 8 chiffres">
+        </label>
+        <label>Date
+          <input type="date" name="date" id="date" required>
+        </label>
+        <label>Heure
+          <input type="time" name="heure" required min="12:00" max="22:30">
+        </label>
+        <label>Nombre de personnes
+          <select name="personnes">
+            <option>1</option><option selected>2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option><option>7</option><option>8</option>
+          </select>
+        </label>
+        <label class="large">Message (facultatif)
+          <textarea name="message" rows="3" placeholder="Allergies, anniversaire, chaise bébé…"></textarea>
+        </label>
+        <button type="submit" class="bouton large">Réserver</button>
+        <p class="retour large" id="retour-reservation" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ==================== PIED DE PAGE ==================== -->
+  <footer class="pied">
+    <div><p class="logo">ÉCLAT</p><p>Le goût d’exception, l’art de recevoir</p></div>
+    <!-- À remplacer par vos vraies informations -->
+    <div><h4>Adresse</h4><p>Votre adresse ici<br>Votre ville</p></div>
+    <div><h4>Horaires</h4><p>Tous les jours<br>12h00 – 23h00</p></div>
+    <div><h4>Contact</h4><p>Votre numéro ici<br>Votre e-mail ici</p></div>
+  </footer>
+
+  <!-- ==================== PANIER ==================== -->
+  <div class="voile" id="voile"></div>
+  <aside class="panier" id="panier" aria-label="Votre panier" inert>
+    <div class="panier-entete">
+      <h2>Votre panier</h2>
+      <button type="button" id="fermer-panier" aria-label="Fermer le panier">×</button>
+    </div>
+    <ul class="panier-liste" id="panier-liste"></ul>
+    <p class="panier-vide" id="panier-vide">Votre panier est vide.</p>
+    <div class="panier-pied">
+      <p class="total"><span>Total</span><strong id="total"></strong></p>
+      <form id="formulaire-commande">
+        <input type="text" name="nom" placeholder="Votre nom" required aria-label="Votre nom">
+        <input type="tel" name="telephone" placeholder="Votre téléphone" required aria-label="Votre téléphone">
+        <select name="mode" aria-label="Mode de retrait">
+          <option>À emporter</option>
+          <option>Sur place</option>
+        </select>
+        <button type="submit" class="bouton">Commander</button>
+      </form>
+      <p class="retour" id="retour-commande" role="status"></p>
+    </div>
+  </aside>
+
+  <div class="notification" id="notification" role="status"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
