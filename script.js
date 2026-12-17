@@ -1,4 +1,4 @@
-/* ========== 1. RÉGLAGES (modifiez ici) ========== */
+
 const DEVISE = "DT";
 // Numéro WhatsApp qui recevra les commandes et réservations,
 // avec l'indicatif, sans "+" ni espaces (ex. "216XXXXXXXX").
